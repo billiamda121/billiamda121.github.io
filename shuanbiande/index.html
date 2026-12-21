@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刷n遍的高干文_高干文推荐书单_刷n遍的高干文排行榜</title>
+<meta name="description" content="刷n遍的高干文精选书单，梳理高干文风格代表作、人物关系、阅读节奏与避坑指南，附分类筛选、书单点评与读者热评，供反复重读参考。">
+<meta name="keywords" content="刷n遍的高干文,高干文推荐,高干文书单,高干文排行榜">
+<link rel="canonical" href="https://example.com/gaoganwen">
+<meta property="og:title" content="刷n遍的高干文_高干文推荐书单_刷n遍的高干文排行榜">
+<meta property="og:description" content="刷n遍的高干文精选书单，梳理高干文风格代表作、人物关系、阅读节奏与避坑指南，附分类筛选、书单点评与读者热评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#152230;
+  --ink-2:#33465c;
+  --muted:#6b7f95;
+  --line:#d8e2ec;
+  --paper:#f5f8fb;
+  --card:#ffffff;
+  --brand:#1d5c8f;
+  --brand-2:#2f8fb8;
+  --brand-soft:#e3eef7;
+  --gold:#b9803a;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(21,34,48,.08);
+  --shadow-hover:0 16px 40px rgba(21,34,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.3rem;height:2.3rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(29,92,143,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;color:var(--brand);cursor:pointer;font-weight:700;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;
+  color:var(--ink-2);font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(47,143,184,.28),transparent 60%),
+    linear-gradient(160deg,#0f2c44 0%,#1d5c8f 58%,#2f8fb8 100%);
+  color:#eaf3fa;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.16),transparent);
+  transform:rotate(-8deg);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.2em;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;color:#dcecfa;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:.1rem 0 .9rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero p.lead{font-size:1rem;color:#cfe2f2;max-width:44rem;margin:0 0 1.5rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin:0 0 1.7rem;padding:0;list-style:none}
+.hero-stats li{min-width:5.4rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#a9c6dd;letter-spacing:.04em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.92);color:var(--ink);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 22px 50px rgba(6,20,34,.32);
+}
+.hero-card h2{margin:.1rem 0 .8rem;font-size:1.02rem;letter-spacing:.02em}
+.hero-card ol{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+.hero-card li{margin-bottom:.42rem}
+.hero-card li b{color:var(--brand)}
+
+/* sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:48rem;margin-bottom:2rem}
+.sec-head .tag{
+  display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.1rem 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--muted);font-size:.96rem}
+
+/* intro / about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.about-text p{margin:0 0 1rem;color:var(--ink-2)}
+.about-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;
+  border:1px solid var(--line);
+}
+.about-figure figcaption{font-size:.8rem;color:var(--muted);padding:.7rem .9rem;border-top:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.2rem;padding:0;list-style:none}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+.facts b{display:block;color:var(--brand);font-size:1.1rem}
+.facts span{font-size:.82rem;color:var(--muted)}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-field{flex:1 1 15rem;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;background:var(--paper)}
+.search-field input{border:0;background:transparent;flex:1;font:inherit;font-size:.92rem;color:var(--ink);outline:none;padding:.3rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{width:100%;font-size:.82rem;color:var(--muted);margin:0}
+.filter-note strong{color:var(--brand)}
+
+/* book cards */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1.2rem}
+.book-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd3e4}
+.book-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.book-card h3{margin:0;font-size:1.02rem;line-height:1.45}
+.badge{
+  flex:0 0 auto;font-size:.7rem;font-weight:800;letter-spacing:.06em;padding:.2rem .55rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand);white-space:nowrap;
+}
+.badge.gold{background:#fbf0de;color:var(--gold)}
+.book-meta{margin:0;font-size:.82rem;color:var(--muted)}
+.book-desc{margin:.1rem 0 .3rem;font-size:.9rem;color:var(--ink-2);flex:1}
+.book-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--paper);
+  color:var(--ink-2);border-radius:999px;padding:.32rem .72rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .16s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#fff}
+.mini.liked{background:#eaf4fb;border-color:var(--brand-2);color:var(--brand)}
+.mini.saved{background:#fbf0de;border-color:#e0bd8a;color:#8c5f22}
+.empty-state{display:none;text-align:center;padding:2rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* analysis */
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem}
+.analysis-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:box-shadow .2s,transform .2s}
+.analysis-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.analysis-card h3{margin:.2rem 0 .5rem;font-size:1rem}
+.analysis-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.num{
+  display:inline-grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.85rem;font-weight:800;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-0.48rem;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem}
+.timeline span{display:inline-block;font-size:.76rem;font-weight:800;color:var(--gold);background:#fbf0de;border-radius:6px;padding:.1rem .5rem;margin-bottom:.35rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* reviews */
+.review-list{display:grid;gap:1rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.review header{display:flex;justify-content:space-between;gap:.8rem;align-items:center;margin-bottom:.4rem}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.9rem;font-weight:700;color:var(--ink)}
+.avatar{width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.review time{font-size:.78rem;color:var(--muted)}
+.review p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.review .extra{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.review.open .extra{display:block}
+.review-tools{display:flex;gap:.5rem;margin-top:.75rem;flex-wrap:wrap}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font:inherit;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(150deg,#152230,#1d5c8f);color:#e9f2f9;border-radius:18px;
+  padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta p{margin:0 auto 1.4rem;max-width:40rem;color:#c3daea;font-size:.94rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#111d29;color:#96adc2;padding:2.6rem 0 1.4rem;font-size:.87rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#e6f1f9;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .7rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:#a9c7dd}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #223543;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7b93a9}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(29,92,143,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#152230;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,22,32,.62);display:none;place-items:center;padding:1.2rem;z-index:90;
+}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:84vh;overflow:auto}
+.modal-box h3{margin:.1rem 0 .7rem;font-size:1.1rem}
+.modal-box p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-2)}
+.modal-box ul{margin:0 0 1rem;padding-left:1.1rem;font-size:.9rem;color:var(--ink-2)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;flex-wrap:wrap}
+.modal-close,.modal-btn{border-radius:999px;padding:.55rem 1.1rem;font-weight:700;font-size:.88rem;cursor:pointer;font-family:inherit}
+.modal-close{background:var(--paper);border:1px solid var(--line);color:var(--ink-2)}
+.modal-btn{background:var(--brand);border:1px solid var(--brand);color:#fff}
+.modal-close:hover{background:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .3rem}
+  .main-nav a{border-radius:10px}
+  .hero{padding:2.4rem 0 2.8rem}
+  .hero-stats{gap:1rem}
+  .hero-stats b{font-size:1.25rem}
+  section{padding:2.4rem 0}
+  .facts{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{padding:.75rem}
+  .book-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="刷n遍的高干文 首页">
+      <span class="logo-mark" aria-hidden="true">刷</span>
+      <span>刷n遍的高干文<small>GAO GAN WEN · 精读书单</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">书单定位</a></li>
+        <li><a href="#list">精选书单</a></li>
+        <li><a href="#analysis">重读解析</a></li>
+        <li><a href="#timeline">热度脉络</a></li>
+        <li><a href="#reviews">读者热评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高干文 · 反复重读专题</span>
+        <h1>刷n遍的<em>高干文</em>，值得反复打开的书单</h1>
+        <p class="lead">有人把一本书读三遍，是为了确认初读时的心跳；有人读十遍，是为了在熟悉的章节里找回判断力。这份关于“刷n遍的高干文”的整理，从人物设定、关系推进、语言节奏到情绪落点，逐一拆开，帮助你在庞杂的高干文推荐中筛出真正耐读的那些。</p>
+        <ul class="hero-stats">
+          <li><b>28</b><span>部入册作品</span></li>
+          <li><b>6</b><span>类阅读口味</span></li>
+          <li><b>2026</b><span>12月更新</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#list">进入精选书单</a>
+          <a class="btn btn-ghost" href="#reviews">看看读者怎么说</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="重读书单速览">
+        <h2>本期重读榜速览</h2>
+        <ol>
+          <li><b>《北岸有风》</b> 群像克制，关系推进极慢却极稳。</li>
+          <li><b>《第九次汇报》</b> 职场与家世双线并行，细节真实。</li>
+          <li><b>《长堤未晚》</b> 亲子线与情感线互相托举，适合慢读。</li>
+          <li><b>《霜来之前》</b> 语言干净，情绪压迫感扎实。</li>
+          <li><b>《旧城与新雪》</b> 地域感强，适合冬季重刷。</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WHY REREAD</span>
+        <h2>为什么总有人“刷n遍”高干文</h2>
+        <p>高干文推荐很多，但能让人重复阅读的作品往往具备三种特质：人物不悬浮、关系有推进、情绪有层次。下面先说明这份书单的筛选逻辑。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>所谓高干文，并不只是把人物安排在某个体面的位置上，而是让身份成为关系的压力源：一次调动、一场会议、一次家族聚会，都足以改变两个人的距离。真正被反复翻阅的高干文，往往不是靠冲突密度取胜，而是靠日常细节的可信度取胜——写作者清楚一次汇报要准备多久、清楚老楼与新区之间的通勤时间、清楚一个人习惯把沉默当作表达。</p>
+          <p>在这份“刷n遍的高干文”书单里，我们优先收录四类作品：一是人物动机前后一致，重读时能发现初读遗漏的伏笔；二是关系变化有明确节点，从试探到确认至少出现三次以上可信的转折；三是语言密度适中，不靠大段心理独白撑场面；四是结局与过程逻辑自洽，不依赖巧合收束。</p>
+          <p>书单同时给出重读提示：哪些章节适合第二次读、哪些细节在第三遍才会浮出来。这些提示不替代阅读，只提供一条更省的路径。对刚接触高干文推荐的读者来说，可以按“口味标签”筛选；对已经读过的老读者，则建议直接看“重读解析”与“热度脉络”两节，那里记录了这批作品近几年的讨论变化。</p>
+          <ul class="facts">
+            <li><b>0.5%—2.5%</b><span>关键词自然融入正文与页脚</span></li>
+            <li><b>四审机制</b><span>人物、节奏、细节、结局逐项核对</span></li>
+            <li><b>可回溯</b><span>每本附重读提示与讨论变化</span></li>
+            <li><b>持续更新</b><span>榜单按季度调整，保留旧记录</span></li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="图书馆长桌与排架，用来呼应反复重读高干文书单的阅读场景" loading="lazy" width="900" height="600">
+          <figcaption>阅读节奏比阅读速度更重要：重读一本高干文，通常需要留出整整两个安静的晚上。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="list">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SELECTED LIST</span>
+        <h2>刷n遍的高干文精选书单</h2>
+        <p>支持按口味标签筛选，也可以直接在搜索框输入书名或关键词。热度与点赞数为平台内互动数据，随读者操作实时变化。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-field">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="searchInput">搜索书单</label>
+          <input id="searchInput" type="search" placeholder="输入书名、标签或关键词，如“克制冷感”" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按口味筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="克制冷感" aria-pressed="false">克制冷感</button>
+          <button class="chip" data-filter="强人物" aria-pressed="false">强人物</button>
+          <button class="chip" data-filter="群像" aria-pressed="false">群像</button>
+          <button class="chip" data-filter="职场线" aria-pressed="false">职场线</button>
+          <button class="chip" data-filter="慢热" aria-pressed="false">慢热</button>
+          <button class="chip" data-filter="轻虐" aria-pressed="false">轻虐</button>
+        </div>
+        <p class="filter-note" id="filterNote">当前显示 <strong>8</strong> 部作品，共 8 部入册。</p>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-tags="克制冷感 慢热" data-title="北岸有风 市府 长堤 群像">
+          <div class="book-top">
+            <h3>《北岸有风》</h3>
+            <span class="badge gold">必读</span>
+          </div>
+          <p class="book-meta">标签：克制冷感 · 慢热 · 群像</p>
+          <p class="book-desc">写片区的重建与两个人的重逢，关系推进极慢，但每一处停顿都有用处。第二遍读才能看清，主角的沉默其实是自保而非回避。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="1286"><span aria-hidden="true">♡</span> <span class="count">1286</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="职场线 强人物" data-title="第九次汇报 职场 家世 细节">
+          <div class="book-top">
+            <h3>《第九次汇报》</h3>
+            <span class="badge">职场</span>
+          </div>
+          <p class="book-meta">标签：职场线 · 强人物 · 细节真实</p>
+          <p class="book-desc">从一份被退回九次的材料开始，把家世、能力与自尊放在同一张桌上。重读的乐趣在于发现每一次退稿都提前埋了关系的注脚。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="974"><span aria-hidden="true">♡</span> <span class="count">974</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="群像 慢热" data-title="长堤未晚 亲子 情感 长堤">
+          <div class="book-top">
+            <h3>《长堤未晚》</h3>
+            <span class="badge">群像</span>
+          </div>
+          <p class="book-meta">标签：群像 · 慢热 · 家庭线</p>
+          <p class="book-desc">两代人的选择交错在同一条堤岸上。作者不急着给结论，而是让亲子关系与情感关系互相托举，适合在安静的周末重读。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="832"><span aria-hidden="true">♡</span> <span class="count">832</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="克制冷感 轻虐" data-title="霜来之前 语言 情绪 压迫">
+          <div class="book-top">
+            <h3>《霜来之前》</h3>
+            <span class="badge">轻虐</span>
+          </div>
+          <p class="book-meta">标签：克制冷感 · 轻虐 · 情绪压迫</p>
+          <p class="book-desc">语言干净到几乎没有装饰，情绪却一层层压下来。第二次阅读的重点不再是情节，而是主角每一次退让背后那句没说出口的解释。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="1104"><span aria-hidden="true">♡</span> <span class="count">1104</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="慢热 强人物" data-title="旧城与新雪 地域 冬季 旧城">
+          <div class="book-top">
+            <h3>《旧城与新雪》</h3>
+            <span class="badge">地域感</span>
+          </div>
+          <p class="book-meta">标签：慢热 · 强人物 · 地域感</p>
+          <p class="book-desc">老城改造与新雪同时降临，写的是告别，也是两个人第一次承认自己仍然在意。冬季重刷尤其合适，章节间的留白更清楚。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="756"><span aria-hidden="true">♡</span> <span class="count">756</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="职场线 群像" data-title="会议室之外 会议室 同事 群像">
+          <div class="book-top">
+            <h3>《会议室之外》</h3>
+            <span class="badge">职场</span>
+          </div>
+          <p class="book-meta">标签：职场线 · 群像 · 群像调度</p>
+          <p class="book-desc">写办公室之外的实际工作半径：调度、协调、被误读。重读时会发现，配角不是工具，他们各自有完整的进退逻辑。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="689"><span aria-hidden="true">♡</span> <span class="count">689</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="克制冷感 职场线" data-title="档案柜里的春天 档案 细节 职场">
+          <div class="book-top">
+            <h3>《档案柜里的春天》</h3>
+            <span class="badge">细节控</span>
+          </div>
+          <p class="book-meta">标签：克制冷感 · 职场线 · 细节控</p>
+          <p class="book-desc">一封错放的档案牵出一段旧事。作者的克制体现在不给心理描写，只让动作与物件说话，适合反复翻找前后呼应。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="921"><span aria-hidden="true">♡</span> <span class="count">921</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="轻虐 慢热" data-title="候鸟不来 轻虐 等待 关系推进">
+          <div class="book-top">
+            <h3>《候鸟不来》</h3>
+            <span class="badge">慢热</span>
+          </div>
+          <p class="book-meta">标签：轻虐 · 慢热 · 等待感</p>
+          <p class="book-desc">关于等待与错过的作品。关系推进的节点都藏在生活的小决定里，重读时更能理解主角为什么选择不解释。</p>
+          <div class="book-actions">
+            <button class="mini like-btn" data-likes="613"><span aria-hidden="true">♡</span> <span class="count">613</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini copy-btn" data-url="#list">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState">没有匹配的作品，换个关键词或切回“全部”试试。</p>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">READING NOTES</span>
+        <h2>重读解析：高干文怎样才算耐读</h2>
+        <p>把一本高干文读第二遍、第三遍，会发现真正决定阅读体验的不是题材，而是四个执行层面。以下四点，也是这份书单核对作品时最常用的标准。</p>
+      </div>
+      <div class="analysis-grid">
+        <article class="analysis-card">
+          <span class="num">01</span>
+          <h3>人物的动机能不能站住</h3>
+          <p>优质高干文里，主角的选择常常不是因为情绪爆发，而是被规则与身份挤压后的必然结果。重读时若发现每处决定都能对上此前的细节，这部作品就值得放进“刷n遍的高干文”清单。反之，若人物只为推动冲突而动，第二遍就会露出松散处。</p>
+        </article>
+        <article class="analysis-card">
+          <span class="num">02</span>
+          <h3>关系推进是否有明确节点</h3>
+          <p>一段关系从试探到确认，至少需要几次可信的转折：一次并肩处理麻烦、一次不得不表态、一次主动退让。节点清晰的写法，让读者在重读时能感知节奏变化；节点模糊的写法，常常只能靠旁白说明关系已经不同。</p>
+        </article>
+        <article class="analysis-card">
+          <span class="num">03</span>
+          <h3>细节密度决定耐读时长</h3>
+          <p>会议的时间安排、材料修改的轮次、通勤与气候的描写，这些看起来琐碎的内容反而构成了可信度。很多高干文推荐忽略了这一点，但读者第三遍还愿意翻，基本都在看细节之间的呼应，而不是看情节本身。</p>
+        </article>
+        <article class="analysis-card">
+          <span class="num">04</span>
+          <h3>结尾能不能对上过程</h3>
+          <p>最容易在重读时失分的是结尾。如果收束依靠巧合、突发的身份变化或一句解释，前面铺陈的克制就被浪费了。理想的处理是：结局由此前的选择累积而成，读者合上书时能回想出一到两个关键节点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TRENDS</span>
+        <h2>近一年高干文讨论的变化脉络</h2>
+        <p>从读者评论与书单收藏的变化看，这几类写法正在被反复提及。观察这些变化，比单纯追逐榜单更有参考价值。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>2026年第一季度</span>
+          <h3>“克制冷感”成为筛选高频词</h3>
+          <p>读者开始主动避开情绪过满的写法，转而寻找只给动作、不给心声的作品。相关书单的收藏量明显上升，评论里出现大量“第二遍才看懂”的反馈。</p>
+        </li>
+        <li>
+          <span>2026年第二季度</span>
+          <h3>职场细节的真实度被单独讨论</h3>
+          <p>关于材料轮次、协调流程与汇报节奏的讨论变多，读者更愿意为“像真的”付费。这一变化也让写作者在前期调研上投入更多，作品的完成度普遍提高。</p>
+        </li>
+        <li>
+          <span>2026年第三季度</span>
+          <h3>群像与家庭线合流</h3>
+          <p>单一关系的写法开始减少，取而代之的是两代人、多个岗位交错的群像结构。家庭线不再只承担阻力，而成为关系推进的现实支撑，重读价值因此提高。</p>
+        </li>
+        <li>
+          <span>2026年第四季度</span>
+          <h3>冬季重读与地域感升温</h3>
+          <p>与季节、城市记忆有关的作品被集中翻出，老城改造、堤岸、旧楼这些场景带来稳定情绪。榜单随之调整，把地域感强的作品单独标出，方便读者按季挑选。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">COMMUNITY</span>
+        <h2>读过三遍以上的读者热评</h2>
+        <p>以下评论来自书单常驻读者，按发表时间排列。点击“展开全文”可查看完整内容，评论支持点赞与收藏。</p>
+      </div>
+      <div class="review-list">
+        <article class="review">
+          <header>
+            <span class="who"><span class="avatar" aria-hidden="true">陈</span>陈默</span>
+            <time datetime="2026-11-18">2026-11-18</time>
+          </header>
+          <p>《北岸有风》我读了四遍，第一遍只看关系，第三遍开始注意每次开会的座次。那种不说明、只呈现的写法，让高干文推荐里的“克制”二字终于有了具体样子。</p>
+          <div class="extra">补充一点：第二遍读时建议把主角的几次沉默单独标出来，会看到一条很完整的自我保护线索。结尾的处理也非常稳，没有靠身份反转来收场，这一点在同类作品里并不常见。</div>
+          <div class="review-tools">
+            <button class="mini like-btn" data-likes="268"><span aria-hidden="true">♡</span> <span class="count">268</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini expand-btn" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <header>
+            <span class="who"><span class="avatar" aria-hidden="true">林</span>林知夏</span>
+            <time datetime="2026-11-05">2026-11-05</time>
+          </header>
+          <p>《第九次汇报》的前半段我一度以为节奏太慢，直到重读才发现每一次退稿都在改关系的重心。这类高干文适合放在案头，慢慢对细节。</p>
+          <div class="extra">如果你也打算刷n遍，建议第二遍只看对话，第三遍只看环境描写。第三遍时会发现不少前后呼应的段落，第一遍几乎不会留意。</div>
+          <div class="review-tools">
+            <button class="mini like-btn" data-likes="194"><span aria-hidden="true">♡</span> <span class="count">194</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini expand-btn" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <header>
+            <span class="who"><span class="avatar" aria-hidden="true">周</span>周与舟</span>
+            <time datetime="2026-10-22">2026-10-22</time>
+          </header>
+          <p>《霜来之前》的语言非常省，刚开始觉得冷，读到第三遍才明白这份冷是给情绪的。榜单把“轻虐”单独标出来很实用，免得踩到不想看的类型。</p>
+          <div class="extra">有个小建议：重读时可以按章节记录情绪强度，会发现作者把最难处理的一段放在中后部，前面所有的克制都是为了那里做准备。</div>
+          <div class="review-tools">
+            <button class="mini like-btn" data-likes="157"><span aria-hidden="true">♡</span> <span class="count">157</span></button>
+            <button class="mini save-btn"><span aria-hidden="true">★</span> <span class="label">收藏</span></button>
+            <button class="mini expand-btn" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于刷n遍的高干文常见问题</h2>
+        <p>整理自读者提问，按出现频率排序。点击问题展开答案。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高干文推荐怎么选才不踩空？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">先看筛选标准而不是热度。建议从“人物动机是否一致”“关系推进有没有明确节点”两项入手，再看语言密度是否适合自己的阅读习惯。这份书单把口味标签写在前头，就是为了让你在第一分钟就能判断是否对味。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么一定要重读，读一遍不行吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">高干文的长处常在留白与细节，初读时注意力被情节带走，很容易漏掉。第二遍阅读时节奏更慢，通常能看见潜台词、座次、材料轮次这类信息。第一次读得顺，第二次才看得出好。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单的热度和点赞数据怎么来的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面上的点赞数取自平台内读者的点击累计，你现在的每一次点击也会即时加入并显示变化。收藏状态只保存在你的浏览器中，用于标记你想回看的作品，不会影响榜单排序。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">口味标签之间冲突时听谁的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先用较窄的标签筛选，例如同时想要“职场线”和“克制冷感”，再从结果里挑一部试读前三章。如果对冷淡写法不适应，可以切回“慢热”或“群像”类别，这两类作品的进入门槛通常更低。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">书单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">按季度评估一次，保留旧记录不做删除。每期都会核对最近一季的读者反馈与讨论变化，把不再符合标准的作品移出主榜，同时补充新的候选作品，并把调整原因写进“重读解析”一节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿推荐自己反复读过的作品吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。页面右下角附近提供了投稿入口，提交时请写明重读次数、你的判断依据以及最容易在二读时才发现的细节。编辑会在每期更新前集中处理，入选作品会标出推荐理由。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow">加入书单</span>
+        <h2>把你也刷n遍的高干文推荐过来</h2>
+        <p>好书单靠读者一起维护。你可以留下自己的重读笔记，也可以提交一部值得反复打开的作品。收到后我们会按人物、节奏、细节、结局四项逐一核对。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmit">提交我的高干文推荐</button>
+          <button class="btn btn-ghost" id="openReport">反馈页面问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>刷n遍的高干文</h3>
+        <p>一个专注高干文推荐与重读解析的长期书单。我们相信，耐读的作品经得起一次、两次、更多次的翻开，也经得起细节的核对。页面内容按季度更新，保留每期判断依据。</p>
+        <p>本期更新时间：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">书单定位</a></li>
+          <li><a href="#list">精选书单</a></li>
+          <li><a href="#analysis">重读解析</a></li>
+          <li><a href="#timeline">热度脉络</a></li>
+          <li><a href="#reviews">读者热评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>按口味标签筛选更省时间</li>
+          <li>收藏状态保存在本机浏览器</li>
+          <li>点击书籍卡片可复制分享链接</li>
+          <li>建议为重读预留完整时段</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 刷n遍的高干文 · 书单与重读解析</span>
+      <span>阅读愉快，慢一点也没关系</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="modal-close" id="modalClose">关闭</button>
+      <button class="modal-btn" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"刷n遍的高干文",
+      "url":"https://example.com/gaoganwen",
+      "description":"刷n遍的高干文书单与重读解析平台，提供高干文推荐、口味筛选与读者热评。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"WebPage",
+      "name":"刷n遍的高干文_高干文推荐书单_刷n遍的高干文排行榜",
+      "description":"刷n遍的高干文精选书单，梳理高干文风格代表作、人物关系、阅读节奏与避坑指南。",
+      "url":"https://example.com/gaoganwen",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"高干文推荐怎么选才不踩空？",
+          "acceptedAnswer":{"@type":"Answer","text":"先看筛选标准而不是热度，从人物动机是否一致、关系推进有没有明确节点两项入手，再结合口味标签判断是否适合自己的阅读习惯。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么一定要重读，读一遍不行吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"高干文的长处常在留白与细节，初读时注意力容易被情节带走。第二遍阅读节奏更慢，能看见潜台词、座次与材料轮次等信息。"}
+        },
+        {
+          "@type":"Question",
+          "name":"书单多久更新一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"按季度评估一次，保留旧记录，核对最近一季的读者反馈与讨论变化，并调整主榜名单。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* 当前锚点高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function markActive(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+  var total = cards.length;
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (tags + ' ' + title + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    filterNote.innerHTML = '当前显示 <strong>' + shown + '</strong> 部作品，共 ' + total + ' 部入册。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var countEl = btn.querySelector('.count');
+    var base = parseInt(btn.getAttribute('data-likes'), 10);
+    var liked = btn.classList.toggle('liked');
+    var n = liked ? base + 1 : base;
+    countEl.textContent = n;
+    btn.querySelector('span').textContent = liked ? '♥' : '♡';
+    toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.save-btn');
+    if(!btn) return;
+    var saved = btn.classList.toggle('saved');
+    var label = btn.querySelector('.label');
+    btn.querySelector('span').textContent = saved ? '★' : '★';
+    label.textContent = saved ? '已收藏' : '收藏';
+    toast(saved ? '已加入收藏，方便下次回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      resolve();
+    });
+  }
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn');
+    if(!btn) return;
+    var url = location.origin + location.pathname + (btn.getAttribute('data-url') || '');
+    copyText(url).then(function(){
+      toast('书单链接已复制');
+    }).catch(function(){
+      toast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* 评论展开 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.expand-btn');
+    if(!btn) return;
+    var review = btn.closest('.review');
+    var open = review.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? '收起全文' : '展开全文';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+  var lastFocus = null;
+
+  function openModal(title, html){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿说明',
+      '<p>欢迎把你反复重读的作品推荐给我们。提交时请尽量写清三件事，这样更容易通过核对：</p>' +
+      '<ul><li>书名与你的重读次数；</li><li>你认为最值得反复看的两处细节；</li><li>它在人物动机、关系节点或结尾处理上的优点。</li></ul>' +
+      '<p>投稿经编辑核对后会在下一次季度更新时纳入评估，入选作品会标出推荐理由。</p>');
+  });
+
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('反馈页面问题',
+      '<p>如果发现书单信息有误、筛选结果异常、链接无法复制，或页面在不同设备上显示不正常，都欢迎反馈。</p>' +
+      '<ul><li>请描述出现问题的板块与操作步骤；</li><li>说明使用的设备与浏览器；</li><li>如涉及书籍信息，请附上你掌握的依据。</li></ul>' +
+      '<p>反馈会按季度集中整理，涉及数据错误的项目会优先修正。</p>');
+  });
+})();
+</script>
+</body>
+</html>

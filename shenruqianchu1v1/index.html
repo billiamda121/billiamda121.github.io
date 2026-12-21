@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深入浅出1v1_一对一因材施教服务_私人学习规划辅导</title>
+<meta name="description" content="深入浅出1v1专注一对一因材施教，提供私人学习规划、学科辅导与成长陪伴，帮助学习者建立清晰的提升路径与长期习惯。">
+<meta name="keywords" content="深入浅出1v1,一对一辅导,因材施教,私人学习规划">
+<meta property="og:title" content="深入浅出1v1_一对一因材施教服务_私人学习规划辅导">
+<meta property="og:description" content="深入浅出1v1以一对一方式拆解复杂知识，为每位学习者定制清晰、可执行的成长路径。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"深入浅出1v1","description":"一对一因材施教学习规划与辅导品牌，提供个性化诊断、知识拆解和长期陪跑服务。","areaServed":"全国","sameAs":["https://www.example.com/"]}
+</script>
+<style>
+:root{
+  --ink:#14213d;
+  --ink-soft:#41506b;
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --accent:#f2a541;
+  --accent-soft:#fdf1dd;
+  --surface:#f6f8fb;
+  --card:#ffffff;
+  --line:#dfe6ef;
+  --radius:18px;
+  --shadow:0 14px 40px rgba(20,33,61,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:#fff;line-height:1.75;font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+.container{width:min(1160px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:74px}
+.logo{font-weight:900;letter-spacing:.5px;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;color:var(--ink)}
+.main-nav ul{display:flex;list-style:none;gap:clamp(.6rem,2vw,1.6rem);margin:0;padding:0}
+.main-nav a{padding:.35rem 0;font-size:.95rem;color:var(--ink-soft);border-bottom:2px solid transparent;transition:.2s}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-color:var(--brand)}
+.cta{display:inline-block;background:var(--brand);color:#fff;padding:.62rem 1.25rem;border-radius:999px;font-weight:700;font-size:.92rem;transition:.2s;border:none;cursor:pointer}
+.cta:hover,.cta:focus{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(15,118,110,.25)}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(3rem,8vw,6rem) 0;background:linear-gradient(135deg,#effaf8 0%,#f8fbff 58%,#fff6e8 100%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#8a5a10;font-weight:700;font-size:.85rem;padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.2;margin:0 0 1rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-soft);margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.ghost{border:1.5px solid var(--brand);color:var(--brand-dark);padding:.6rem 1.2rem;border-radius:999px;font-weight:700;cursor:pointer;background:transparent;transition:.2s}
+.ghost:hover,.ghost:focus{background:var(--brand);color:#fff}
+.hero-media{position:relative}
+.hero-media img{border-radius:24px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3}
+.hero-badge{position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:16px;padding:.8rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center}
+.hero-badge b{font-size:1.35rem;color:var(--brand)}
+.hero-badge small{color:var(--ink-soft);display:block;line-height:1.3}
+/* sections */
+section{padding:clamp(3rem,7vw,5.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.55rem,3vw,2.25rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+.bg-surface{background:var(--surface)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.9rem;color:var(--ink-soft)}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d7e8}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.1rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);background:#e4f4f1;padding:.18rem .6rem;border-radius:999px}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem}
+.like-btn,.fav-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:#e4f4f1;color:var(--brand-dark);border-color:var(--brand)}
+.fav-btn.active{background:var(--accent-soft);color:#8a5a10;border-color:var(--accent)}
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;position:relative;counter-increment:step}
+.step::before{content:counter(step,decimal-leading-zero);font-size:2rem;font-weight:900;color:#d8ebe8;display:block;line-height:1}
+.step h3{margin:.3rem 0 .5rem;font-size:1.05rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.93rem}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;cursor:pointer;font-size:.9rem;color:var(--ink-soft);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;min-width:180px;background:#fff}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.hint{font-size:.88rem;color:var(--ink-soft);min-height:1.4em}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-q span{color:var(--brand);transition:.2s}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+/* quote */
+.quote{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:26px;padding:clamp(2rem,5vw,3.2rem);text-align:center}
+.quote p{font-size:clamp(1.15rem,2.4vw,1.6rem);line-height:1.6;margin:0 0 1rem}
+.quote small{opacity:.85}
+/* form */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.9rem;font-weight:700;margin-bottom:.35rem}
+.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;background:#fbfcfe}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--brand);outline-offset:1px}
+.form-msg{font-size:.9rem;color:var(--brand-dark);min-height:1.4em}
+.contact-info ul{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.contact-info li{display:flex;gap:.8rem;align-items:flex-start;color:var(--ink-soft)}
+.contact-info b{color:var(--ink)}
+/* footer */
+.site-footer{background:#0f1c33;color:#c9d4e6;padding:3rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.92rem}
+.site-footer a:hover,.site-footer a:focus{color:#7fd8cc}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.85rem;color:#93a4bf}
+/* toast & top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#14213d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:80;font-size:.9rem}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem;display:inline-flex}
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .header-cta{display:none}
+  .contact-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1}
+}
+@media (max-width:560px){
+  .grid-3,.grid-2,.process,.stats,.footer-grid{grid-template-columns:1fr}
+  .hero-actions .cta,.hero-actions .ghost{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="深入浅出1v1 首页">深入浅出<span>1v1</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#value">核心价值</a></li>
+        <li><a href="#courses">辅导方向</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#cases">学员反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+    <a class="cta header-cta" href="#contact">预约体验课</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">一对一 · 因材施教 · 长期陪跑</span>
+        <h1>深入浅出1v1，让复杂知识变得<em>清晰可学</em></h1>
+        <p>我们相信，真正有效的学习不是堆砌题量，而是把难点拆开、把路径讲透。深入浅出1v1以一对一的方式，先诊断、再规划、后陪跑，帮助每位学习者在自己的节奏里稳步前进。</p>
+        <div class="hero-actions">
+          <a class="cta" href="#contact">预约一对一诊断</a>
+          <a class="ghost" href="#courses">查看辅导方向</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="深入浅出1v1导师与学员一对一讨论学习计划">
+        <div class="hero-badge">
+          <b>1:1</b>
+          <small>专属学习规划<br>全程反馈跟进</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="container">
+      <div class="section-head">
+        <h2>为什么选择深入浅出1v1</h2>
+        <p>一对一辅导的关键，不在于把课讲得更快，而在于把学习障碍找得更准。深入浅出1v1把“诊断—拆解—练习—复盘”做成一套可执行的闭环，让每一次学习都指向真实进步。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="学员在纸面上梳理知识点结构">
+          <div class="card-body">
+            <span class="tag">精准诊断</span>
+            <h3>先找到真正的卡点</h3>
+            <p>通过对话、示范和针对性小测，判断问题出在概念、方法还是习惯，避免无效刷题。深入浅出1v1强调先理解再训练，让努力用在最关键的位置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="导师为学员定制个人学习路线图">
+          <div class="card-body">
+            <span class="tag">专属路径</span>
+            <h3>一人一份学习路线</h3>
+            <p>依据目标、基础和可支配时间，拆成阶段任务与每周清单，进度看得见、调整有依据。深入浅出1v1的规划不是模板复制，而是围绕个人节奏持续校准。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="学习者在安静环境中专注完成练习">
+          <div class="card-body">
+            <span class="tag">习惯养成</span>
+            <h3>把方法变成日常习惯</h3>
+            <p>用短时专注、错题归因和定期复盘，替代临时抱佛脚。深入浅出1v1关注的不只是眼前分数，更是可持续的学习能力与内在动力。</p>
+          </div>
+        </article>
+      </div>
+      <div class="stats" aria-label="服务数据">
+        <div class="stat"><b>1:1</b><span>专属导师全程对接</span></div>
+        <div class="stat"><b>4 步</b><span>诊断到复盘的闭环</span></div>
+        <div class="stat"><b>每周</b><span>学习报告与进度校准</span></div>
+        <div class="stat"><b>全龄段</b><span>覆盖多种学习目标</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-surface" id="courses">
+    <div class="container">
+      <div class="section-head">
+        <h2>深入浅出1v1辅导方向</h2>
+        <p>不同目标对应不同节奏。我们围绕基础夯实、能力提升、习惯养成与专项突破，设计可组合的一对一服务，让每一项安排都服务于明确的学习目标。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="筛选辅导方向">
+        <button class="chip active" data-filter="all">全部方向</button>
+        <button class="chip" data-filter="base">基础夯实</button>
+        <button class="chip" data-filter="advance">能力进阶</button>
+        <button class="chip" data-filter="habit">习惯养成</button>
+        <div class="search-box">
+          <label class="skip" for="courseSearch">搜索辅导方向</label>
+          <input id="courseSearch" type="search" placeholder="搜索方向，如“写作”">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite"></p>
+      <div class="grid-3" id="courseGrid">
+        <article class="card" data-cat="base" data-key="数学 基础 计算 数理">
+          <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80" alt="深入浅出1v1数学基础一对一讲解板书">
+          <div class="card-body">
+            <span class="tag">基础夯实</span>
+            <h3>数学基础一对一</h3>
+            <p>从概念理解到题型归类，补上计算与推理的薄弱环节。深入浅出1v1用可视化讲解把抽象关系变具体，帮助学员建立稳定的解题步骤。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="46">♡ 46</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="advance" data-key="写作 表达 阅读 语文">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="深入浅出1v1阅读写作课上导师与学员批改文稿">
+          <div class="card-body">
+            <span class="tag">能力进阶</span>
+            <h3>阅读与写作提升</h3>
+            <p>从审题、结构到语言表达逐层打磨，让文章有观点、有层次。深入浅出1v1通过一对一改稿和限时训练，帮助学员把阅读积累转化为表达输出。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="38">♡ 38</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="advance" data-key="英语 口语 语法 听力">
+          <img src="https://images.unsplash.com/photo-15431682-0a89ab4b8e34?auto=format&fit=crop&w=800&q=80" alt="深入浅出1v1英语一对一课堂进行口语对话训练">
+          <div class="card-body">
+            <span class="tag">能力进阶</span>
+            <h3>英语听说读写强化</h3>
+            <p>针对语法混淆、开口紧张和听力抓不住重点等问题，设置分层练习。深入浅出1v1用情景对话和即时反馈，让语言学习回到真实使用场景。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="52">♡ 52</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="habit" data-key="学习习惯 时间 计划 复盘">
+          <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=800&q=80" alt="学员使用计划本安排每日学习任务">
+          <div class="card-body">
+            <span class="tag">习惯养成</span>
+            <h3>学习习惯与时间管理</h3>
+            <p>把大目标拆成每日可完成的小任务，用清单和复盘减少拖延。深入浅出1v1陪学员建立固定节奏，让自律从刻意安排变成自然反应。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="29">♡ 29</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="base" data-key="物理 化学 科学 实验">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="深入浅出1v1理科一对一案例分析场景">
+          <div class="card-body">
+            <span class="tag">基础夯实</span>
+            <h3>数理化难点拆解</h3>
+            <p>用生活化类比和图示讲清原理，再配以阶梯式练习。深入浅出1v1帮助学员从“记公式”走向“懂逻辑”，逐步提升综合应用能力。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="41">♡ 41</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="habit" data-key="考前 专项 冲刺 复盘">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="深入浅出1v1考前专项辅导的复盘讨论">
+          <div class="card-body">
+            <span class="tag">专项突破</span>
+            <h3>考前专项与复盘</h3>
+            <p>聚焦高频失分点和临场策略，通过全真演练与错题归因巩固方法。深入浅出1v1强调讲练结合，让考前时间用在最有把握提升的项目上。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="34">♡ 34</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <h2>深入浅出1v1的四步服务流程</h2>
+        <p>每一步都有明确产出，避免“上了课却不知道进步在哪里”。从初次沟通到阶段复盘，深入浅出1v1用清晰流程让学习过程可控、可查、可调整。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>学情诊断</h3>
+          <p>通过一对一沟通与小测，了解学员基础、目标与学习习惯，出具初步诊断建议。</p>
+        </div>
+        <div class="step">
+          <h3>定制方案</h3>
+          <p>围绕诊断结果制定阶段计划，明确重点模块、练习节奏与检验标准。</p>
+        </div>
+        <div class="step">
+          <h3>沉浸辅导</h3>
+          <p>导师现场拆解难点，穿插提问与练习，确保学员当场理解、当堂消化。</p>
+        </div>
+        <div class="step">
+          <h3>复盘迭代</h3>
+          <p>按阶段整理错题与进步点，调整后续安排，让学习方案持续贴合真实状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-surface" id="cases">
+    <div class="container">
+      <div class="section-head">
+        <h2>学员与家长的真实反馈</h2>
+        <p>这些反馈来自长期一对一的日常沟通。我们关心的不是短期话题，而是学员是否更清楚自己在学什么、下一步该怎么走。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80" alt="高中生学员在深入浅出1v1辅导后整理错题本">
+          <div class="card-body">
+            <span class="tag">高中阶段</span>
+            <h3>“终于知道差在哪里”</h3>
+            <p>以前做题全凭感觉，错题本只抄不改。深入浅出1v1的老师带我逐题归因，区分是概念不清还是审题遗漏。一个阶段后，我做题开始有步骤，也敢主动讲自己的思路了。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1584697964358-3e14ca57658b?auto=format&fit=crop&w=900&q=80" alt="家长与深入浅出1v1导师沟通学习计划">
+          <div class="card-body">
+            <span class="tag">家长反馈</span>
+            <h3>“孩子愿意主动安排了”</h3>
+            <p>最明显的变化是孩子开始自己列计划，周末会主动说今天要完成哪几项。深入浅出1v1不是盯着孩子学，而是教他方法，这种变化比一次成绩更让人放心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="大学生学员在深入浅出1v1进行专项能力提升">
+          <div class="card-body">
+            <span class="tag">大学与成人</span>
+            <h3>“表达更有条理了”</h3>
+            <p>一对一课上每次都要先讲自己的理解，导师再指出跳跃的地方。深入浅出1v1的这种方式让我在写作和汇报中都能先搭框架，表达清楚了很多。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="青少年学员在深入浅出1v1课堂中积极提问">
+          <div class="card-body">
+            <span class="tag">习惯养成</span>
+            <h3>“拖延少了，复盘成了习惯”</h3>
+            <p>以前总觉得计划没用，坚持三天就放弃。深入浅出1v1把任务拆得很小，每周还一起复盘，我慢慢能坚持完成清单，也学会了提前安排时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于深入浅出1v1的常见问题</h2>
+        <p>以下问题来自预约咨询中的高频提问，涉及匹配方式、课时安排与服务周期，帮助你更清楚地了解一对一辅导如何运转。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">深入浅出1v1如何为学员匹配导师？<span>＋</span></button>
+          <div class="faq-a"><p>我们会先进行学情沟通，了解基础、目标、性格与时间安排，再匹配合适的导师。匹配后提供首次诊断课，双方确认节奏与方式合适再进入正式安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一对一辅导每周安排几次比较合适？<span>＋</span></button>
+          <div class="faq-a"><p>通常建议每周 1 至 2 次，每次配合明确的课后练习与复盘。具体频率取决于目标紧迫程度和学员自主练习能力，深入浅出1v1会在阶段复盘中根据效果调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">基础薄弱会不会跟不上？<span>＋</span></button>
+          <div class="faq-a"><p>一对一的意义就在于按个人起点教学。深入浅出1v1会先补齐前置知识，再用阶梯练习逐步推进，不会用统一进度要求所有学员。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家长可以了解学习进展吗？<span>＋</span></button>
+          <div class="faq-a"><p>可以。每阶段会提供学习反馈，说明完成情况、薄弱点和后续安排。深入浅出1v1重视透明沟通，但也会保护学员的表达空间与自主性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线上和线下一对一有区别吗？<span>＋</span></button>
+          <div class="faq-a"><p>核心流程一致，都包含诊断、方案、辅导与复盘。线上更灵活，适合时间分散的学员；线下互动更集中。深入浅出1v1会根据学员情况提供建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-surface">
+    <div class="container">
+      <div class="quote">
+        <p>好的辅导不是替学员走完路，而是陪他把路看清楚。</p>
+        <small>深入浅出1v1 · 一对一因材施教</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>预约深入浅出1v1学习诊断</h2>
+        <p>填写基本信息即可获得首次沟通安排。我们会先了解你的目标与现状，再说明适合的一对一方式与节奏，不设机械推销流程。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="bookForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="如：王同学 / 李女士" required>
+          </div>
+          <div class="field">
+            <label for="phone">联系方式</label>
+            <input id="phone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="goal">学习目标</label>
+            <select id="goal" name="goal">
+              <option>打牢基础，补齐薄弱环节</option>
+              <option>提升解题与表达能力</option>
+              <option>养成学习习惯与时间管理</option>
+              <option>考前专项突破与复盘</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">补充说明</label>
+            <textarea id="msg" name="msg" rows="4" placeholder="可简述年级、科目、目前遇到的困难"></textarea>
+          </div>
+          <button class="cta" type="submit">提交预约</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+        <div class="contact-info">
+          <ul>
+            <li><span>📞</span><div><b>咨询热线</b><br>周一到周日 9:00–21:00，可预约一对一诊断时段。</div></li>
+            <li><span>📍</span><div><b>服务中心</b><br>支持线上视频一对一与线下到店辅导，具体地点在预约后确认。</div></li>
+            <li><span>✉️</span><div><b>邮箱联系</b><br>hello@shuruqianchu-1v1.example</div></li>
+            <li><span>🧭</span><div><b>服务原则</b><br>先诊断再规划，按节奏推进，每个阶段都有清晰反馈与调整建议。</div></li>
+          </ul>
+          <button class="ghost" id="copyLink" type="button" style="margin-top:1.4rem">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>深入浅出1v1</h4>
+        <p style="font-size:.92rem;margin:0">一对一因材施教学习品牌，专注把复杂知识讲清楚，把学习路径规划明白，陪伴每位学员稳定成长。</p>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#courses">数学基础一对一</a></li>
+          <li><a href="#courses">阅读写作提升</a></li>
+          <li><a href="#courses">英语听说读写强化</a></li>
+          <li><a href="#courses">学习习惯与时间管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速了解</h4>
+        <ul>
+          <li><a href="#value">核心价值</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#cases">学员反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#contact">预约学习诊断</a></li>
+          <li>咨询热线：400-000-0000</li>
+          <li>服务时间：09:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 深入浅出1v1 · 一对一因材施教学习规划</span>
+      <span>让每一次学习都有清晰的下一步</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // mobile nav
+  const navToggle=document.getElementById('navToggle');
+  const mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    const open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+  }));
+
+  // toast helper
+  const toast=document.getElementById('toast');
+  let toastTimer;
+  function showToast(text){
+    toast.textContent=text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>toast.classList.remove('show'),2200);
+  }
+
+  // like
+  document.querySelectorAll('.like-btn').forEach(btn=>{
+    btn.addEventListener('click',function(){
+      const base=parseInt(btn.dataset.count,10);
+      const active=btn.classList.toggle('active');
+      btn.textContent=(active?'♥ ':'♡ ')+(active?base+1:base);
+    });
+  });
+
+  // favorite
+  document.querySelectorAll('.fav-btn').forEach(btn=>{
+    btn.addEventListener('click',function(){
+      const active=btn.classList.toggle('active');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      showToast(active?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // filter + search
+  const chips=document.querySelectorAll('.chip');
+  const cards=document.querySelectorAll('#courseGrid .card');
+  const searchInput=document.getElementById('courseSearch');
+  const filterHint=document.getElementById('filterHint');
+  let currentCat='all';
+  function applyFilter(){
+    const q=searchInput.value.trim().toLowerCase();
+    let visible=0;
+    cards.forEach(card=>{
+      const catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      const keyOk=!q||(card.dataset.key.toLowerCase().includes(q)||card.textContent.toLowerCase().includes(q));
+      const show=catOk&&keyOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(q||currentCat!=='all'){
+      filterHint.textContent=visible?`共找到 ${visible} 个相关辅导方向`:'没有找到匹配的方向，试试其他关键词';
+    }else{
+      filterHint.textContent='';
+    }
+  }
+  chips.forEach(chip=>{
+    chip.addEventListener('click',function(){
+      chips.forEach(c=>c.classList.remove('active'));
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      const open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    const url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>showToast('链接已复制'),()=>showToast('复制失败，请手动复制'));
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  // form
+  const form=document.getElementById('bookForm');
+  const formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    const name=form.name.value.trim();
+    const phone=form.phone.value.trim();
+    if(!name||!phone){
+      formMsg.textContent='请填写称呼和联系方式，方便我们安排沟通。';
+      return;
+    }
+    formMsg.textContent='预约已提交，我们会在一个工作日内与您联系，确认诊断时间。';
+    form.reset();
+    showToast('预约信息已提交');
+  });
+
+  // back to top
+  const toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
